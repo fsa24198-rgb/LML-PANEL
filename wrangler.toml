@@ -5,4 +5,4 @@ compatibility_date = "2026-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "panel"
-database_id = "ID"
+database_id = "b65ba63f-902e-4324-81ec-4f21490bd65c"
