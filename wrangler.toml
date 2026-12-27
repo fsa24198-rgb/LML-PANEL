@@ -1,5 +1,5 @@
 name = "khanjan"
-main = "worker.js"
+main = "debug.js"
 compatibility_date = "2026-07-10"
 compatibility_flags = ["nodejs_compat"]
 
